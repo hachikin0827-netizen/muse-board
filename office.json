@@ -29,6 +29,27 @@
   ],
   "jobs": [
     {
+      "member": "Claude",
+      "result": "5ルール（アイドルを出さない等）",
+      "status": "done",
+      "title": "効率化メモ作成（指示箱#5）"
+    },
+    {
+      "member": "ぼぅ",
+      "status": "in_progress",
+      "title": "指示箱#2 各班への役割案出し"
+    },
+    {
+      "member": "Grok",
+      "status": "in_progress",
+      "title": "指示箱#3 懸賞タネ追加探し"
+    },
+    {
+      "member": "ゆっくり占い",
+      "status": "in_progress",
+      "title": "指示箱#4 バズ案出し（他部署へ相談）"
+    },
+    {
       "member": "Grok",
       "result": "20件（本日12:00締切1件含む）",
       "status": "done",
@@ -70,6 +91,14 @@
   ],
   "meeting": false,
   "log": [
+    {
+      "text": "Claude：指示箱#5 効率化メモ作成（アイドルを出さない5ルール）",
+      "time": "11:15"
+    },
+    {
+      "text": "Muse：指示箱#2・#4をぼぅ（ChatGPT）へ、#3・#4をGrokへ依頼。回答待ち。",
+      "time": "11:13"
+    },
     {
       "text": "全員打ち合わせ：本日12:00締切のパール金属を11:25便の最優先に指定。指示箱#1（Grokのタネ探し）完了。",
       "time": "10:47"
@@ -114,31 +143,31 @@
       "name": "Muse",
       "role": "編集長・統括",
       "state": "working",
-      "task": "指示箱を見回り中（5分ごと）"
+      "task": "指示箱 #2〜#5 を処理中（ぼぅ・Grokへ依頼済み）"
     },
     {
       "color": "#85b8e0",
       "id": "bou",
       "name": "ぼぅ",
       "role": "ChatGPT／下書き・リサーチ",
-      "state": "idle",
-      "task": "指示待ち"
+      "state": "working",
+      "task": "指示箱#2 各班への役割案＋#4 バズ案出し（ChatGPTで回答待ち）"
     },
     {
       "color": "#b39ddb",
       "id": "claude",
       "name": "Claude",
       "role": "日本語の仕上げ・検品",
-      "state": "idle",
-      "task": "指示待ち"
+      "state": "done",
+      "task": "指示箱#5 効率化メモ作成（5ルール）"
     },
     {
       "color": "#9e9e9e",
       "id": "grok",
       "name": "Grok",
       "role": "Xタネ探し",
-      "state": "done",
-      "task": "懸賞タネ20件を供給完了（11:25便へ）"
+      "state": "working",
+      "task": "指示箱#3 懸賞タネ追加探し中＋#4 占いバズ調査"
     },
     {
       "color": "#64b5f6",
@@ -161,8 +190,8 @@
       "id": "uranai",
       "name": "ゆっくり占い",
       "role": "占い投稿",
-      "state": "idle",
-      "task": "今夜21:00 下書き準備"
+      "state": "working",
+      "task": "指示箱#4 バズ案出し（他部署へ相談中）"
     },
     {
       "color": "#82c99a",
@@ -190,5 +219,5 @@
       "task": "素材まち"
     }
   ],
-  "updated": "2026-12-10 10:52"
+  "updated": "2026-12-10 11:15"
 }
